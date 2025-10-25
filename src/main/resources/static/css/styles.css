@@ -1,0 +1,291 @@
+/* src/main/resources/static/css/styles.css */
+
+/* General body styling with a clean, modern look */
+body {
+    background-color: #f4f7fc; /* Soft off-white background for a fresh feel */
+    font-family: 'Inter', 'Arial', sans-serif; /* Modern font stack */
+    color: #2d3748; /* Dark gray for text readability */
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Navbar styling for customer and admin */
+.navbar-light {
+    background: linear-gradient(135deg, #ff4d4d, #ff7675); /* Vibrant red gradient */
+    padding: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-dark {
+    background: linear-gradient(135deg, #2d3748, #4a5568); /* Sleek dark gradient */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand, .nav-link {
+    color: #ffffff !important; /* White text for contrast */
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: rgba(59, 130, 246, 0.2); /* Light blue hover effect */
+    color: #dbeafe !important; /* Soft blue text on hover */
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+}
+
+/* Button styling with vibrant colors and hover effects */
+.btn-primary {
+    background: linear-gradient(135deg, #28a745, #48bb78); /* Green gradient */
+    border: none;
+    border-radius: 6px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #218838, #38a169); /* Darker green gradient */
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #f6ad55, #f6e05e); /* Warm yellow gradient */
+    border: none;
+    border-radius: 6px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+}
+
+.btn-warning:hover {
+    background: linear-gradient(135deg, #ed8936, #ecc94b); /* Darker yellow gradient */
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #dc3545, #f56565); /* Red gradient */
+    border: none;
+    border-radius: 6px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(135deg, #c82333, #e53e3e); /* Darker red gradient */
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #17a2b8, #4fd1c5); /* Teal gradient */
+    border: none;
+    border-radius: 6px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #138496, #38b2ac); /* Darker teal gradient */
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #6b7280, #a0aec0); /* Gray gradient */
+    border: none;
+    border-radius: 6px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+}
+
+.btn-secondary:hover {
+    background: linear-gradient(135deg, #4b5563, #718096); /* Darker gray gradient */
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+/* Card styling with subtle animations */
+.card {
+    border: 2px solid #7f9cf5; /* Soft indigo border */
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Jumbotron for hero sections */
+.jumbotron {
+    background: linear-gradient(135deg, #e9ecef, #edf2f7); /* Subtle gradient */
+    padding: 3rem 2rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Table styling for clean data presentation */
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(79, 209, 197, 0.1); /* Light teal for striped rows */
+}
+
+.table {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+    padding: 1rem;
+}
+
+/* Text colors for emphasis */
+.text-danger {
+    color: #e53e3e !important; /* Vibrant red for errors */
+}
+
+.text-success {
+    color: #38a169 !important; /* Green for success messages */
+}
+
+.text-primary {
+    color: #3182ce !important; /* Blue for primary text */
+}
+
+/* Accordion styling for FAQs */
+.accordion-button {
+    background: linear-gradient(135deg, #f6ad55, #f6e05e); /* Orange-yellow gradient */
+    color: #2d3748;
+    font-weight: 600;
+    border-radius: 6px !important;
+}
+
+.accordion-button:not(.collapsed) {
+    background: linear-gradient(135deg, #ed8936, #ecc94b); /* Darker gradient when open */
+    color: #ffffff;
+}
+
+/* Card title styling */
+.card-title {
+    color: #5a67d8; /* Vibrant indigo for titles */
+    font-weight: 700;
+}
+
+/* Icon navigation styling */
+.icon-nav {
+    margin-right: 10px; /* Consistent spacing */
+    font-size: 1.2rem;
+    color: #4a5568; /* Dark gray for icons */
+    transition: color 0.3s ease;
+}
+
+.icon-nav:hover {
+    color: #2b6cb0; /* Blue on hover */
+}
+
+/* Homepage hero section */
+.hero-section {
+    background: url('/static/images/car-logo.png') no-repeat center center;
+    background-size: cover;
+    height: 450px; /* Slightly taller for impact */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Dark overlay for text readability */
+    z-index: 1;
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 2;
+}
+
+.hero-section p {
+    font-size: 1.25rem;
+    position: relative;
+    z-index: 2;
+    margin-top: 1rem;
+}
+
+/* Container for Tailwind/Bootstrap compatibility */
+.container {
+    max-width: 1200px; /* Slightly wider for modern layouts */
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Footer styling for a cohesive look */
+footer {
+    background: linear-gradient(135deg, #2d3748, #4a5568); /* Dark gradient footer */
+    color: #ffffff;
+    padding: 2rem 0;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+footer a {
+    color: #a0aec0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        height: 300px;
+    }
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .btn-primary, .btn-warning, .btn-danger, .btn-success, .btn-secondary {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+/* Animation for smooth transitions */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.card, .jumbotron, .hero-section {
+    animation: fadeIn 0.5s ease-in;
+}

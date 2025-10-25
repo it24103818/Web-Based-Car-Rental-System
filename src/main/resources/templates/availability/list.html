@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Availability List</title>
+    <link rel="stylesheet" href="/webjars/bootstrap/5.3.0/css/bootstrap.min.css">
+    <!-- Add to <head> of all templates -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="/webjars/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/admin/dashboard">Admin Dashboard</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#adminNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="adminNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="/users/list">Manage Users</a></li>
+                <li class="nav-item"><a class="nav-link" href="/cars/list">Manage Cars</a></li>
+                <li class="nav-item"><a class="nav-link" href="/availability/list">Manage Availability</a></li>
+                <li class="nav-item"><a class="nav-link" href="/bookings/list">Manage Bookings</a></li>
+                <li class="nav-item"><a class="nav-link" href="/incidents/list">Incident Reports</a></li>
+                <li class="nav-item"><a class="nav-link" href="/maintenance/list">Maintenance Management</a></li>
+                <li class="nav-item"><a class="nav-link" href="/faqs/list">Manage FAQs</a></li>
+                <li class="nav-item"><a class="nav-link" href="/feedback/list">View Feedback</a></li>
+                <li class="nav-item"><a class="nav-link" href="/notifications/list">Manage Notifications</a></li>
+            </ul>
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="/logout">Logout</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Admin navbar -->
+<div class="container mt-5">
+    <h2>Car Availability List</h2>
+    <a href="/availability/create" class="btn btn-primary mb-3">Set New Availability</a>
+    <table class="table table-striped">
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Car ID</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Available</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="availability : ${availabilities}">
+            <td th:text="${availability.id}"></td>
+            <td th:text="${availability.carId}"></td>
+            <td th:text="${availability.startDate}"></td>
+            <td th:text="${availability.endDate}"></td>
+            <td th:text="${availability.isAvailable ? 'Yes' : 'No'}"></td>
+            <td>
+                <a th:href="@{/availability/edit/{id}(id=${availability.id})}" class="btn btn-sm btn-warning">Edit</a>
+                <a th:href="@{/availability/delete/{id}(id=${availability.id})}" class="btn btn-sm btn-danger">Delete</a>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+<script src="/webjars/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+<script th:src="@{/js/script.js}"></script>
+</body>
+</html>
